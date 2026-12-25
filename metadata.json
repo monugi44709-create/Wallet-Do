@@ -1,0 +1,6 @@
+{
+  "name": "FB Creator Analytics Pro",
+  "description": "All-in-one Facebook Page analytics dashboard for creators to monitor views, followers, engagement, Reels performance, audience insights, RPM, and earnings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

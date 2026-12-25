@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">FB Creator Analytics</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_earnings">Earnings</string>
+    <string name="nav_reels">Reels</string>
+    <string name="nav_audience">Audience</string>
+    <string name="nav_tools">More</string>
+    <string name="demo_mode_badge">DEMO DATA</string>
+    <string name="manual_data_badge">MANUAL</string>
+    <string name="api_data_badge">META API</string>
+    <string name="connect_facebook">Connect Facebook</string>
+    <string name="reconnect_facebook">Reconnect</string>
+    <string name="disconnect_facebook">Disconnect</string>
+    <string name="notification_channel_name">Performance Alerts</string>
+    <string name="notification_channel_desc">Alerts for notable changes in views, followers, engagement, and earnings.</string>
+</resources>
